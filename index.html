@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>whyisomi — портфолио: ИБ, веб, игры</title>
+<meta name="description" content="Портфолио: инструменты сетевой безопасности, мониторинг и SIEM-lite, веб-проекты и игра KAGE на Godot 4.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#top">whyisomi<span>.</span></a>
+  <nav>
+    <a href="#infosec">ИБ-проекты</a>
+    <a href="#web">Веб и приложения</a>
+    <a href="#games">Игры</a>
+    <a href="#skills">Навыки</a>
+    <a href="https://github.com/whyisomi" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Информационная безопасность · Веб · Игры</p>
+    <h1>Инструменты защиты сетей,<br>веб-сервисы и игры —<br>с нуля до продакшн-репозиториев.</h1>
+    <p class="sub">8 инструментов сетевой безопасности на чистом Python: сканер, монитор,
+    SIEM-lite, honeypot, контроль целостности, поиск секретов, анализ фишинга и проверка
+    паролей. Плюс веб-проекты, Android-приложение и неонуарный платформер на Godot 4.</p>
+    <div class="cta">
+      <a class="btn primary" href="#infosec">Смотреть проекты</a>
+      <a class="btn" href="https://whyisomi.github.io/pass-meter/" target="_blank" rel="noopener">Живой сервис: PassMeter ↗</a>
+      <a class="btn" href="https://github.com/whyisomi" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <div class="stats">
+      <div><b>8</b><span>ИБ-инструментов</span></div>
+      <div><b>60+</b><span>автотестов</span></div>
+      <div><b>CI</b><span>GitHub Actions</span></div>
+      <div><b>3</b><span>направления: ИБ, веб, игры</span></div>
+    </div>
+  </section>
+
+  <section id="infosec" class="section">
+    <h2>Информационная <span>безопасность</span></h2>
+    <p class="section-sub">Все инструменты работают только со стандартной библиотекой Python,
+    покрыты тестами и подключены к CI. Сводная архитектура комплекса —
+    <a href="https://github.com/whyisomi/network-security-lab" target="_blank" rel="noopener">network-security-lab ↗</a></p>
+    <div class="grid">
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/net-scanner/main/docs/demo.gif" alt="NetScanner — демо сканирования">
+        <div class="card-body">
+          <h3>NetScanner</h3>
+          <p>Сетевой сканер: порты и баннеры, HTTP-заголовки, проверка TLS, риск-скор 0–100, отчёты JSON/HTML.</p>
+          <div class="tags"><span>Python</span><span>asyncio</span><span>SSL/TLS</span></div>
+          <a href="https://github.com/whyisomi/net-scanner" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/siem-lite/main/docs/demo.gif" alt="SIEMLite — детект атак в логах">
+        <div class="card-body">
+          <h3>SIEMLite</h3>
+          <p>Мини-SIEM: парсинг auth.log и nginx, детект брутфорса, спрея паролей и HTTP-сканирования, HTML-дашборд.</p>
+          <div class="tags"><span>Python</span><span>log analysis</span><span>SOC</span></div>
+          <a href="https://github.com/whyisomi/siem-lite" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/host-monitor/main/docs/demo.gif" alt="HostMonitor — алерт о недоступности хоста">
+        <div class="card-body">
+          <h3>HostMonitor</h3>
+          <p>Фоновый мониторинг хостов: порты, HTTP-статус, срок TLS-сертификата. Алерты в лог и Telegram.</p>
+          <div class="tags"><span>Python</span><span>monitoring</span><span>Telegram</span></div>
+          <a href="https://github.com/whyisomi/host-monitor" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/secret-scanner/main/docs/demo.gif" alt="SecretScanner — поиск секретов в коде">
+        <div class="card-body">
+          <h3>SecretScanner</h3>
+          <p>Поиск случайно закоммиченных ключей и токенов в коде и git-истории. Маскировка секретов, exit 1 для CI.</p>
+          <div class="tags"><span>Python</span><span>DevSecOps</span><span>CI</span></div>
+          <a href="https://github.com/whyisomi/secret-scanner" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/file-integrity/main/docs/demo.gif" alt="FIM — детект подмены файла">
+        <div class="card-body">
+          <h3>File Integrity Monitor</h3>
+          <p>Контроль целостности файлов по SHA-256: базовая линия, детект modified/added/deleted, алерты в лог и Telegram.</p>
+          <div class="tags"><span>Python</span><span>SHA-256</span><span>monitoring</span></div>
+          <a href="https://github.com/whyisomi/file-integrity" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/honeypot/main/docs/demo-v2.gif" alt="Honeypot — сбор попыток входа">
+        <div class="card-body">
+          <h3>Honeypot</h3>
+          <p>Фейковый HTTP/SSH-приёмник: сбор попыток входа и сканер-проб в JSONL. Пароли — только хэш-префикс и длина.</p>
+          <div class="tags"><span>Python</span><span>IDS</span><span>sockets</span></div>
+          <a href="https://github.com/whyisomi/honeypot" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/phishing-checker/main/docs/demo.gif" alt="PhishCheck — анализ фишинговой страницы">
+        <div class="card-body">
+          <h3>PhishCheck</h3>
+          <p>Анализ URL на фишинг: тайпосквоттинг, punycode, цепочки редиректов, TLS, сигналы страницы. Риск-скор 0–100.</p>
+          <div class="tags"><span>Python</span><span>heuristics</span><span>TLS</span></div>
+          <a href="https://github.com/whyisomi/phishing-checker" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <img loading="lazy" src="https://raw.githubusercontent.com/whyisomi/pass-meter/main/docs/screenshot.png" alt="PassMeter — веб-проверка пароля">
+        <div class="card-body">
+          <h3>PassMeter</h3>
+          <p>Веб-проверка надёжности пароля на TypeScript: энтропия в браузере + сверка с HIBP по k-anonymity.</p>
+          <div class="tags"><span>TypeScript</span><span>JavaScript</span><span>HIBP</span></div>
+          <a href="https://github.com/whyisomi/pass-meter" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://whyisomi.github.io/pass-meter/" target="_blank" rel="noopener">Живой сервис ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="web" class="section">
+    <h2>Веб и <span>приложения</span></h2>
+    <div class="grid">
+      <article class="card">
+        <div class="tile tile-web">РИС</div>
+        <div class="card-body">
+          <h3>РИС-Дизайн — сайт студии</h3>
+          <p>Сайт дизайн-студии интерьеров: услуги ремонта и отделки под ключ в Самаре, галерея и заявки.</p>
+          <div class="tags"><span>Web</span><span>Frontend</span></div>
+          <a href="https://github.com/whyisomi/ris-design" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="tile tile-android">LF</div>
+        <div class="card-body">
+          <h3>lordfilm-app</h3>
+          <p>Android-клиент lordfilm: просмотр, скачивание и офлайн-просмотр контента.</p>
+          <div class="tags"><span>Android</span><span>Mobile</span></div>
+          <a href="https://github.com/whyisomi/lordfilm-app" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="tile tile-app">SK</div>
+        <div class="card-body">
+          <h3>SafeKit</h3>
+          <p>Портфолио-приложение на React + TypeScript: чек-листы, контакты, настройки — данные только в localStorage.</p>
+          <div class="tags"><span>React</span><span>TypeScript</span></div>
+          <a href="https://github.com/whyisomi/-safekit" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="games" class="section">
+    <h2>Игры <span>на Godot 4</span></h2>
+    <article class="card wide">
+      <img loading="lazy" src="assets/kage.jpg" alt="KAGE — кадр геймплея">
+      <div class="card-body">
+        <h3>KAGE — неонуарный платформер про катану</h3>
+        <p>Кампания из 15 актов в 3 главах с хабом между ними, 6 архетипов боссов с фазами,
+        8 типов врагов, прокачка, синергии через события, AI-арт в едином стиле, процедурные
+        биомы и отлаженная боевая «сочность»: хитстопы, афтеримидж, физический шарф.
+        Рендер 960×540, физика 120 Гц, GL Compatibility. В разработке.</p>
+        <div class="tags"><span>Godot 4</span><span>GDScript</span><span>2D platformer</span><span>game feel</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Навыки <span>и стек</span></h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3>Информационная безопасность</h3>
+        <p>Сетевой анализ и сканирование · мониторинг доступности и целостности · анализ логов и детект атак (SOC) · TLS/SSL · honeypot-техники · парольная политика и HIBP · DevSecOps (secret-scanning в CI) · эвристики фишинга</p>
+      </div>
+      <div class="skill-group">
+        <h3>Разработка</h3>
+        <p>Python (asyncio, сокеты, стандартная библиотека) · TypeScript / JavaScript · HTML / CSS · React · Git и GitHub Actions CI · Linux · HTTP-протоколы и парсинг</p>
+      </div>
+      <div class="skill-group">
+        <h3>Игры</h3>
+        <p>Godot 4 / GDScript · игровые циклы и баланс · системы эффектов по событиям · процедурные уровни · оптимизация под 120 Гц физики</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contacts">
+    <h2>Контакты</h2>
+    <p class="section-sub">Все исходники, тесты и демо — на GitHub. Самый быстрый способ понять уровень — открыть репозитории выше.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/whyisomi" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://whyisomi.github.io/pass-meter/" target="_blank" rel="noopener">PassMeter (живой сервис) ↗</a>
+      <a class="btn" href="https://github.com/whyisomi/network-security-lab" target="_blank" rel="noopener">Сводный кейс ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer>whyisomi · портфолио: ИБ-инструменты, веб и игры</footer>
+<script src="script.js"></script>
+</body>
+</html>
